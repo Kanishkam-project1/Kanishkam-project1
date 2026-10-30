@@ -1,32 +1,68 @@
-<h1 align="center">Hi 👋, I'm KANISHKA M</h1>
-<h3 align="center">Aspiring VLSI Engineer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kanishkam-project1&label=Profile%20views&color=0e75b6&style=flat" alt="kanishkam-project1" /> </p>
+# Hi, I'm Kanishka M 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kanishkam-project1" alt="kanishkam-project1" /></a> </p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=520&lines=VLSI+%26+RTL+Design+Engineer;Verilog+HDL+Developer;FPGA+and+IoT+Enthusiast)](https://github.com/Kanishkam-project1)
 
-- 🌱 I’m currently learning **FSM Design, RTL Design, Verilog HDL Design, combinational & sequential circuits. VLSI &Digital: Digital Electronics, Digital Logic Design , ASIC design Fundamental, Design Verification. Programming Languages : C, C++, Python, Verilog HDL,Systemverilog. Verification & Simulation : Testbench Development , Functional Simulation , Waveform Analysis.**
+Electronics and Communication Engineering student at **Vivekanandha College of Technology for Women** (Affiliated to Anna University, Chennai) · Salem, Tamil Nadu, India
 
-- 👯 I’m looking to collaborate on [Traffic Light Controller using Verilog HDL](project1/Traffic-lightcontroller-verilog)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-D4AF37?style=for-the-badge)](YOUR-PORTFOLIO-LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2F7BFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishka-mani-ece-engineer)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-FF3D9A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kanimani2506@gmail.com)
 
-- 🤝 I’m looking for help with [Half Adder using Verilog HDL](https://github.com/Kanishkam-project1/verilog-half-adder.git)
+</div>
 
-- 📝 I regularly write articles on [https://www.linkedin.com/in/kanishka-mani-ece-engineer](https://www.linkedin.com/in/kanishka-mani-ece-engineer)
+---
 
-- 💬 Ask me about **I’m Kanishka, a final-year Electronics and Communication Engineering student at Vivekanandha College of Technology for Women, focused on RTL design, Verilog HDL, FPGA and VLSI. I enjoy designing digital circuits and checking them in simulation until the waveforms match what I intended. My work includes an FSM-based traffic light controller and a half adder modelled at three levels, and I completed a VLSI internship at Futuron Solutions. I also won 3rd prize at a national level technical symposium for my paper on a VLSI-based hardware accelerator for Edge AI. I’m looking for opportunities in RTL design and design verification.**
+## About me
 
-- 📫 How to reach me **kanimani2506@gmail.com**
+I work on RTL design, Verilog HDL, digital design, FPGA and VLSI. I build FSM-based designs, write testbenches and check waveforms. I also build IoT systems with ESP32 and MQTT. I keep learning and want to build reliable hardware solutions.
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Hxmz6hPVtQJQrUNd3_lN_k0IMuKUmPjJ/view?usp=sharing](https://drive.google.com/file/d/1Hxmz6hPVtQJQrUNd3_lN_k0IMuKUmPjJ/view?usp=sharing)
+- 🎓 B.E. ECE, expected May 2027 · CGPA 8.16
+- 🔧 Currently exploring: FPGA design and verification
+- 📫 Reach me: Kanimani2506@gmail.com · +91 63749 48282
 
-- ⚡ Fun fact **I design traffic lights that never get stuck, using a Verilog FSM.”**
+## Skills and tools
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kanishka m" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kanishka m" height="30" width="40" /></a>
-</p>
+![Verilog](https://img.shields.io/badge/Verilog%20HDL-FF8A00?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2F7BFF?style=flat-square)
+![FSM](https://img.shields.io/badge/FSM%20Design-FF3D9A?style=flat-square)
+![C](https://img.shields.io/badge/C-D4AF37?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-2F7BFF?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FF8A00?style=flat-square&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-2F7BFF?style=flat-square&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-FF3D9A?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-D4AF37?style=flat-square&logo=mqtt&logoColor=black)
+![Node-RED](https://img.shields.io/badge/Node--RED-FF8A00?style=flat-square&logo=nodered&logoColor=white)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-2F7BFF?style=flat-square)
+![Git](https://img.shields.io/badge/Git%20%26%20GitHub-FF3D9A?style=flat-square&logo=github&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**Simulation and design tools:** Icarus Verilog, EDA Playground, EPWave, Wokwi, Xilinx Vivado
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kanishkam-project1&show_icons=true&locale=en" alt="kanishkam-project1" /></p>
+## Projects
+
+| Project | What it does | Tech |
+| --- | --- | --- |
+| [Traffic Light Controller](https://github.com/Kanishkam-project1/Traffic-lightcontroller-verilog) | FSM-based controller for North-South and East-West signals, with a testbench, waveforms and a live dashboard | Verilog HDL, FSM, Testbench |
+| [Half Adder](https://github.com/Kanishkam-project1/verilog-half-adder) | Behavioural, gate-level and switch-level models, with Sum and Carry verified in simulation | Verilog HDL, Digital logic |
+| [Remote Relay Control through MQTT Dashboard](https://github.com/Kanishkam-project1/REMOTE-RELAY-CONTROL-THROUGH-MQTT-DASHBOARD) | ESP32 relay controlled from a Node-RED dashboard over MQTT, with live status, an emergency alert, ThingSpeak graphs and a Google Sheets log (TN Skills Development Hackathon, Level 2, Team Skill Up) | ESP32, MQTT, Node-RED, Wokwi |
+
+## Internships
+
+- **VLSI Intern, Futuron Solutions** (11 to 25 Dec 2025): RTL design, digital logic and basic verification concepts
+- **Intern, Ematrix Embedded and Software Solutions** (20 to 24 Jun 2025): Arduino programming and a Rainwater Prediction for IoT mini project
+
+## Achievements
+
+- 🥉 3rd Prize, Paper Presentation, Abhigyaan 2K25 National Level Technical Symposium
+- 🎤 Presented "VLSI-Based Hardware Accelerator for Edge AI Application" at KSR College of Engineering
+- 🎓 FPGA Design for Embedded Systems, University of Colorado Boulder
+- 🥈 2nd Prize, Mathematics Exhibition (working model)
+
+---
+
+<div align="center">
+
+⭐ Thanks for visiting my profile!
+
+</div>
