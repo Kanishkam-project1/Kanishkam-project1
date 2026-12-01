@@ -1,177 +1,399 @@
-Act as an expert GitHub profile designer and frontend developer. Create a highly unique, premium, futuristic and visually stunning GitHub Profile README.md for Kanishka M.
+<!-- ========================================================= -->
+<!-- KANISHKA M | PREMIUM ENGINEERING GITHUB PROFILE           -->
+<!-- Replace YOUR_GITHUB_USERNAME throughout this README.      -->
+<!-- ========================================================= -->
 
-The profile must look like a personal engineering portfolio, not a basic GitHub README. Use a premium black background aesthetic with neon purple, electric blue and cyan accents.
+<!-- ===================== HERO SECTION ====================== -->
 
-IMPORTANT: Generate the complete, ready-to-paste README.md source code. Use GitHub-compatible Markdown, HTML and externally hosted SVG/GIF images. Do not give explanations instead of code.
+<div align="center">
 
-1. HERO SECTION – ANIMATED INTRODUCTION
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,30:160B35,65:071C3D,100:050510&height=220&section=header&text=KANISHKA%20M&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=ELECTRONICS%20%7C%20VLSI%20%7C%20EMBEDDED%20SYSTEMS&descSize=17&descAlignY=65&descColor=00E5FF"/>
 
-- Create a premium futuristic animated header banner.
-- Add an animated typing SVG with these lines:
-  - Hi, I'm Kanishka M
-  - Electronics and Communication Engineering Student
-  - Aspiring VLSI Engineer
-  - Embedded Systems Developer
-  - FPGA & RTL Design Enthusiast
-- Add a professional welcome message.
-- Use an elegant engineering-themed visual with circuit-board patterns, glowing effects and microchip graphics.
-- Keep the design professional and recruiter-friendly.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=800&height=120&lines=Hi%2C+I'm+Kanishka+M;Electronics+and+Communication+Engineering+Student;Aspiring+VLSI+Engineer;Embedded+Systems+Developer;FPGA+%26+RTL+Design+Enthusiast" alt="Typing SVG"/>
 
-2. ABOUT ME
+<br/>
 
-Create an attractive About Me section with animated icons.
+<img src="https://img.shields.io/badge/ENGINEERING-FOCUSED-8A2BE2?style=for-the-badge&logo=target&logoColor=white"/>
+<img src="https://img.shields.io/badge/VLSI-ENTHUSIAST-0078FF?style=for-the-badge&logo=amd&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMBEDDED-SYSTEMS-00C9D8?style=for-the-badge&logo=espressif&logoColor=white"/>
 
-I'm Kanishka M, an Electronics and Communication Engineering student passionate about hardware design and emerging technologies.
+<br/><br/>
 
-My interests:
+**Welcome to my engineering space.**
 
-- VLSI Design and RTL Design
-- FPGA Development
-- Embedded Systems
-- Internet of Things (IoT)
-- Digital Electronics
-- Hardware and Software Integration
+*Exploring silicon, designing logic, building intelligent systems.*
 
-My goal is to develop innovative engineering solutions and build a career in the semiconductor and embedded technology industry.
+<br/>
 
-3. TECHNICAL SKILLS
+<img width="75%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
 
-Create three visually distinct skill categories using technology icons and glowing-style badges.
+</div>
 
-HARDWARE & DESIGN:
+<!-- ===================== ABOUT ME ========================== -->
 
-- Verilog HDL
-- RTL Design
-- FPGA
-- Digital Electronics
-- Xilinx Vivado
+<h2 align="center">01 / ABOUT ME</h2>
 
-PROGRAMMING:
+<div align="center">
 
-- Embedded C
-- C
-- Python
+<img src="https://skillicons.dev/icons?i=electronics,arduino,python,c&theme=dark" />
 
-TOOLS & SOFTWARE:
+</div>
 
-- Icarus Verilog
-- GTKWave
-- Xilinx Vivado
-- VS Code
-- Google Colab
+<p align="center">
+  I'm <b>Kanishka M</b>, an Electronics and Communication Engineering student
+  passionate about hardware design, semiconductor technology and emerging innovations.
+</p>
 
-Use genuine technology icons from skillicons.dev or Devicon wherever available.
+<p align="center">
+  My engineering journey focuses on connecting digital hardware with intelligent
+  software solutions through practical projects and continuous learning.
+</p>
 
-4. FEATURED ENGINEERING PROJECTS
+<div align="center">
 
-Design an attractive project showcase with individual project cards.
+| INTEREST AREA | FOCUS |
+|:---:|:---|
+| **VLSI & RTL** | Digital design, Verilog HDL and RTL development |
+| **FPGA** | Hardware implementation and simulation |
+| **Embedded Systems** | Embedded C and microcontroller applications |
+| **Internet of Things** | ESP32, MQTT and cloud connectivity |
+| **Digital Electronics** | Logic design and sequential circuits |
+| **Hardware Integration** | Hardware-software interfacing |
 
-PROJECT 01:
-Traffic Light Controller Using Verilog HDL
+<br/>
+
+**MISSION**
+
+To develop innovative engineering solutions and build a career
+in the semiconductor and embedded technology industry.
+
+</div>
+
+---
+
+<!-- ===================== TECHNICAL SKILLS ================== -->
+
+<h2 align="center">02 / TECHNICAL ARSENAL</h2>
+
+<div align="center">
+
+### HARDWARE & DIGITAL DESIGN
+
+<img src="https://img.shields.io/badge/Verilog%20HDL-181717?style=for-the-badge&logo=verilog&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/RTL%20Design-241044?style=for-the-badge&logo=chip&logoColor=white"/>
+<img src="https://img.shields.io/badge/FPGA-00599C?style=for-the-badge&logo=xilinx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Digital%20Electronics-15152B?style=for-the-badge&logo=cirrusci&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Xilinx%20Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
+
+### PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=c,python&theme=dark"/>
+
+<img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+
+### TOOLS & SOFTWARE
+
+<img src="https://img.shields.io/badge/Icarus%20Verilog-171717?style=for-the-badge&logo=verilog&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/GTKWave-191970?style=for-the-badge&logo=wave&logoColor=white"/>
+<img src="https://img.shields.io/badge/Xilinx%20Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=vscode,arduino,github&theme=dark"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+
+</div>
+
+---
+
+<!-- ===================== PROJECTS ========================== -->
+
+<h2 align="center">03 / FEATURED ENGINEERING PROJECTS</h2>
+
+<p align="center">
+  <i>Engineering ideas transformed into practical implementations.</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. TRAFFIC LIGHT CONTROLLER</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/RTL-DESIGN-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/VERILOG-HDL-0078FF?style=flat-square"/>
+</p>
+
+**Traffic Light Controller Using Verilog HDL**
 
 - FSM-based traffic light control.
 - RTL design and simulation.
-- Icarus Verilog and GTKWave.
-- Display waveform and simulation results.
+- State transition implementation.
+- Waveform analysis using GTKWave.
+- Simulation using Icarus Verilog.
 
-PROJECT 02:
-Rainwater Prediction System
+**Technologies**
+
+`Verilog HDL` `FSM` `Icarus Verilog` `GTKWave`
+
+<p align="center">
+
+<!-- Replace with your actual repository URL -->
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_TRAFFIC_LIGHT_REPO">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">02. RAINWATER PREDICTION</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/EMATRIX-INTERNSHIP-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/EMBEDDED-C-0078FF?style=flat-square"/>
+</p>
+
+**Rainwater Prediction System**
 
 - Developed during Ematrix internship.
 - Embedded C implementation.
-- Rainwater prediction system development.
+- Worked on rainwater prediction system development.
+- Practical exposure to embedded project development.
 
-PROJECT 03:
-ESP32-Based Smart Ring Emergency Detection
+**Technologies**
+
+`Embedded C` `Embedded Systems`
+
+<p align="center">
+
+<!-- Replace with your actual repository URL -->
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_RAINWATER_REPO">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">03. SMART RING EMERGENCY DETECTION</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ESP32-IOT-00A86B?style=flat-square"/>
+<img src="https://img.shields.io/badge/EMERGENCY-DETECTION-8A2BE2?style=flat-square"/>
+</p>
+
+**ESP32-Based Smart Ring Emergency Detection**
 
 - ESP32-based emergency detection concept.
 - Two-stage emergency confirmation.
-- IoT communication and cloud integration.
+- IoT communication architecture.
+- Cloud integration concept.
+- Multiple-person emergency alert approach.
 
-PROJECT 04:
-MQTT-Based Remote Relay Control System
+**Technologies**
 
-- MQTT communication.
-- ESP32 relay control.
-- IoT dashboard and remote monitoring.
+`ESP32` `IoT` `Firebase` `Wi-Fi` `Embedded C`
 
-For every project, provide:
+<p align="center">
 
-- Project title.
-- Short description.
-- Technology badges.
-- View Project button linking to the relevant GitHub repository.
+<!-- Replace with your actual repository URL -->
 
-Use placeholder links where repository URLs are not available. Never invent repository URLs.
+<a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_SMART_RING_REPO">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-5. INTERNSHIP EXPERIENCE
+</p>
 
-Create an elegant vertical timeline.
+</td>
 
-EMATRIX INTERNSHIP
+<td width="50%" valign="top">
 
-- Project: Rainwater Prediction System.
-- Technology: Embedded C.
-- Highlight practical project development and technical learning.
+<h3 align="center">04. MQTT REMOTE RELAY CONTROL</h3>
 
-Add another internship entry only if verified information is available. Otherwise, leave an editable placeholder.
+<p align="center">
+<img src="https://img.shields.io/badge/MQTT-COMMUNICATION-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/ESP32-IOT-0078FF?style=flat-square"/>
+</p>
 
-6. GITHUB ANALYTICS DASHBOARD
+**MQTT-Based Remote Relay Control System**
 
-Create a premium dashboard with:
+- Remote relay control using ESP32.
+- MQTT-based communication.
+- IoT dashboard integration.
+- Remote monitoring and control.
+- Connected device communication.
 
-- GitHub contribution statistics.
-- GitHub streak statistics.
-- Most used programming languages.
-- GitHub contribution activity graph.
-- Profile visitor counter.
+**Technologies**
 
-Use supported services such as:
+`ESP32` `MQTT` `HiveMQ` `Node-RED` `IoT`
 
-- github-readme-stats
-- streak-stats
-- github-readme-activity-graph
-- profile-counter services.
+<p align="center">
 
-Use the correct GitHub username placeholder and make all image URLs configurable.
+<!-- Replace with your actual repository URL -->
 
-7. CONNECT WITH ME
+<a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_MQTT_REPO">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-Create beautiful clickable social buttons with icons.
+</p>
 
-- LinkedIn: https://www.linkedin.com/in/kanishka-mani-ece-engineer
-- GitHub: Use my actual GitHub username.
-- Portfolio: Add an editable placeholder until my public website link is available.
-- Email: Add an editable placeholder until my public email is confirmed.
+</td>
+</tr>
+</table>
 
-Use attractive badges with labels:
-VIEW LINKEDIN | EXPLORE PORTFOLIO | GITHUB PROFILE | CONTACT ME
+---
 
-8. ANIMATION AND VISUAL DESIGN
+<!-- ===================== INTERNSHIP ======================== -->
 
-Use:
+<h2 align="center">04 / INTERNSHIP EXPERIENCE</h2>
 
-- Animated typing SVG.
-- Futuristic technology banner.
-- Glowing skill badges.
-- Animated contribution graph.
-- Circuit-board-inspired visual elements.
-- Neon blue, purple and cyan accents.
-- Professional section separators.
-- Consistent typography and spacing.
+<div align="center">
 
-Use GitHub-supported HTML and Markdown. Avoid JavaScript, CSS animations and unsupported interactive components because GitHub README files do not execute them.
+<img src="https://img.shields.io/badge/EMATRIX-INTERNSHIP-8A2BE2?style=for-the-badge&logo=codeproject&logoColor=white"/>
 
-9. FINAL DESIGN REQUIREMENTS
+</div>
 
-- Make the profile visually impressive on desktop and mobile.
-- Use centered headings and clean section alignment.
-- Avoid excessive emojis.
-- Avoid unnecessary text.
-- Make the profile look like a premium VLSI and Embedded Systems engineer's portfolio.
-- Ensure images and badges use valid external URLs.
-- Do not fabricate achievements, internship details, project links or statistics.
-- Add clear comments showing where I should replace usernames, email and portfolio links.
+### EMATRIX — Embedded Systems
 
-FINAL OUTPUT:
-Generate one complete README.md file in a single Markdown code block, ready to copy into my GitHub profile repository.
+**Project:** Rainwater Prediction System
+
+**Technology:** Embedded C
+
+**Key Highlights**
+
+- Worked on a Rainwater Prediction System project.
+- Applied Embedded C concepts in practical project development.
+- Gained exposure to embedded system development.
+- Improved technical problem-solving and implementation skills.
+
+<br/>
+
+<!-- Editable placeholder for another verified internship -->
+
+<details>
+<summary><b>+ Add another internship experience</b></summary>
+
+### COMPANY NAME
+
+- **Role:** Internship Position
+- **Duration:** Add internship duration
+- **Project:** Add project title
+- **Technologies:** Add technologies used
+- **Highlights:** Add verified learning outcomes
+
+</details>
+
+---
+
+<!-- ===================== GITHUB ANALYTICS ================== -->
+
+<h2 align="center">05 / GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<!-- Replace YOUR_GITHUB_USERNAME with your actual username -->
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&count_private=true&hide_border=true&bg_color=050510&title_color=00E5FF&icon_color=8A2BE2&text_color=FFFFFF&ring_color=00E5FF"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=050510&ring=8A2BE2&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=050510&title_color=00E5FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+### CONTRIBUTION ACTIVITY
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=050510&color=00E5FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true&custom_title=Kanishka's%20Contribution%20Graph"/>
+
+<br/>
+
+### PROFILE VISITORS
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VISITORS&color=8A2BE2&style=for-the-badge"/>
+
+</div>
+
+---
+
+<!-- ===================== CONNECT =========================== -->
+
+<h2 align="center">06 / CONNECT WITH ME</h2>
+
+<p align="center">
+  <i>Let's connect, collaborate and build something innovative.</i>
+</p>
+
+<div align="center">
+
+<!-- LINKEDIN -->
+
+<a href="https://www.linkedin.com/in/kanishka-mani-ece-engineer">
+<img src="https://img.shields.io/badge/VIEW%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<!-- GITHUB -->
+
+<a href="https://github.com/kanishkam-project1">
+<img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- PORTFOLIO: Replace with your published website URL -->
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<!-- EMAIL: Replace with your confirmed public emai -->
+
+<a href="mailto:kanimani2506@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- ===================== CURRENT FOCUS ===================== -->
+
+<h2 align="center">07 / CURRENT ENGINEERING FOCUS</h2>
+
+<div align="center">
+
+| DOMAIN | LEARNING DIRECTION |
+|:---:|:---|
+| VLSI | RTL Design and Digital Design |
+| FPGA | FPGA Implementation and Simulation |
+| Embedded | Embedded C and ESP32 |
+| IoT | MQTT and Cloud Integration |
+| Programming | C and Python |
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILD-LEARN-INNOVATE-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+
+</div>
+
+---
+
+<!-- ===================== FOOTER ============================ -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,40:160B35,75:071C3D,100:050510&height=130&section=footer"/>
+
+### "Designing logic. Building innovation. Engineering the future."
+
+**KANISHKA M | ECE STUDENT | ASPIRING VLSI ENGINEER**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=450&lines=Thanks+for+visiting+my+profile!;Let's+build+the+future+together."/>
+
+</div>
