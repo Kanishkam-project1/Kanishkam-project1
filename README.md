@@ -348,7 +348,7 @@ in the semiconductor and embedded technology industry.
 
 <!-- PORTFOLIO: Replace with your published website URL -->
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://kanishka-ece-portfolio.netlify.app/">
 <img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
