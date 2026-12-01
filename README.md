@@ -1,68 +1,96 @@
-<div align="center">
+Create a unique, premium, futuristic and animated GitHub Profile README.md for Kanishka M.
 
-# Hi, I'm Kanishka M 👋
+Make it visually attractive, professional, interactive-looking and different from ordinary GitHub profiles.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=520&lines=VLSI+%26+RTL+Design+Engineer;Verilog+HDL+Developer;FPGA+and+IoT+Enthusiast)](https://github.com/Kanishkam-project1)
+1. Animated introduction
 
-Electronics and Communication Engineering student at **Vivekanandha College of Technology for Women** (Affiliated to Anna University, Chennai) · Salem, Tamil Nadu, India
+- Add an animated typing headline:
+  "Hi, I'm Kanishka M"
+  "ECE Student | Aspiring VLSI Engineer"
+  "Embedded Systems Developer"
+  "FPGA & RTL Design Enthusiast"
+- Add a beautiful animated GIF or technology-themed banner.
+- Include a short professional introduction.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-D4AF37?style=for-the-badge)](YOUR-PORTFOLIO-LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2F7BFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishka-mani-ece-engineer)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-FF3D9A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kanimani2506@gmail.com)
+2. About Me
 
-</div>
+- Electronics and Communication Engineering student.
+- Interested in VLSI Design, RTL Design, FPGA and Embedded Systems.
+- Passionate about IoT and innovative hardware projects.
+- Always learning and exploring new technologies.
 
----
+3. My Technical Skills
 
-## About me
+Display skills using attractive animated icons, badges and categorized sections.
 
-I work on RTL design, Verilog HDL, digital design, FPGA and VLSI. I build FSM-based designs, write testbenches and check waveforms. I also build IoT systems with ESP32 and MQTT. I keep learning and want to build reliable hardware solutions.
+Hardware & Design:
 
-- 🎓 B.E. ECE, expected May 2027 · CGPA 8.16
-- 🔧 Currently exploring: FPGA design and verification
-- 📫 Reach me: Kanimani2506@gmail.com · +91 63749 48282
+- Verilog HDL
+- RTL Design
+- FPGA
+- Digital Electronics
+- Vivado
 
-## Skills and tools
+Programming:
 
-![Verilog](https://img.shields.io/badge/Verilog%20HDL-FF8A00?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2F7BFF?style=flat-square)
-![FSM](https://img.shields.io/badge/FSM%20Design-FF3D9A?style=flat-square)
-![C](https://img.shields.io/badge/C-D4AF37?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-2F7BFF?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FF8A00?style=flat-square&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-2F7BFF?style=flat-square&logo=arduino&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-FF3D9A?style=flat-square)
-![MQTT](https://img.shields.io/badge/MQTT-D4AF37?style=flat-square&logo=mqtt&logoColor=black)
-![Node-RED](https://img.shields.io/badge/Node--RED-FF8A00?style=flat-square&logo=nodered&logoColor=white)
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-2F7BFF?style=flat-square)
-![Git](https://img.shields.io/badge/Git%20%26%20GitHub-FF3D9A?style=flat-square&logo=github&logoColor=white)
+- Embedded C
+- C
+- Python
 
-**Simulation and design tools:** Icarus Verilog, EDA Playground, EPWave, Wokwi, Xilinx Vivado
+Tools:
 
-## Projects
+- Xilinx Vivado
+- Icarus Verilog
+- GTKWave
+- VS Code
+- Google Colab
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [Traffic Light Controller](https://github.com/Kanishkam-project1/Traffic-lightcontroller-verilog) | FSM-based controller for North-South and East-West signals, with a testbench, waveforms and a live dashboard | Verilog HDL, FSM, Testbench |
-| [Half Adder](https://github.com/Kanishkam-project1/verilog-half-adder) | Behavioural, gate-level and switch-level models, with Sum and Carry verified in simulation | Verilog HDL, Digital logic |
-| [Remote Relay Control through MQTT Dashboard](https://github.com/Kanishkam-project1/REMOTE-RELAY-CONTROL-THROUGH-MQTT-DASHBOARD) | ESP32 relay controlled from a Node-RED dashboard over MQTT, with live status, an emergency alert, ThingSpeak graphs and a Google Sheets log (TN Skills Development Hackathon, Level 2, Team Skill Up) | ESP32, MQTT, Node-RED, Wokwi |
+4. Featured Projects
 
-## Internships
+Create attractive project cards with project title, technology tags and GitHub repository links.
 
-- **VLSI Intern, Futuron Solutions** (11 to 25 Dec 2025): RTL design, digital logic and basic verification concepts
-- **Intern, Ematrix Embedded and Software Solutions** (20 to 24 Jun 2025): Arduino programming and a Rainwater Prediction for IoT mini project
+- Traffic Light Controller using Verilog HDL
+- Rainwater Prediction System using Embedded C
+- ESP32-Based Smart Ring Emergency Detection
+- MQTT-Based Remote Relay Control System
 
-## Achievements
+5. My Internship Experience
 
-- 🥉 3rd Prize, Paper Presentation, Abhigyaan 2K25 National Level Technical Symposium
-- 🎤 Presented "VLSI-Based Hardware Accelerator for Edge AI Application" at KSR College of Engineering
-- 🎓 FPGA Design for Embedded Systems, University of Colorado Boulder
-- 🥈 2nd Prize, Mathematics Exhibition (working model)
+Show internship details in an elegant timeline with organization name, technologies and project details.
 
----
+6. GitHub Analytics
 
-<div align="center">
+Include:
 
-⭐ Thanks for visiting my profile!
+- GitHub contribution graph
+- GitHub statistics
+- Most used languages
+- Contribution streak
+- Profile visitor counter
 
-</div>
+7. Connect With Me
+
+Create attractive clickable social media buttons:
+
+- View My LinkedIn
+- Explore My Portfolio
+- Connect on GitHub
+- Contact Me
+
+Use icons, animated hover effects, glowing borders and smooth visual transitions where supported.
+
+8. Design Theme
+
+- Premium black background with purple, blue and cyan accents.
+- Animated typing effect.
+- Floating technology icons.
+- Animated skill badges.
+- Futuristic circuit-board elements.
+- Professional engineering aesthetic.
+- Fully responsive-looking Markdown layout.
+
+IMPORTANT:
+Generate the complete GitHub README.md source code.
+Use valid GitHub-supported Markdown and HTML.
+All external images and animations must use working URLs.
+Make the profile unique, recruiter-friendly and professional.
