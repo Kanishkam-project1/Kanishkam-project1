@@ -1,96 +1,177 @@
-Create a unique, premium, futuristic and animated GitHub Profile README.md for Kanishka M.
+Act as an expert GitHub profile designer and frontend developer. Create a highly unique, premium, futuristic and visually stunning GitHub Profile README.md for Kanishka M.
 
-Make it visually attractive, professional, interactive-looking and different from ordinary GitHub profiles.
+The profile must look like a personal engineering portfolio, not a basic GitHub README. Use a premium black background aesthetic with neon purple, electric blue and cyan accents.
 
-1. Animated introduction
+IMPORTANT: Generate the complete, ready-to-paste README.md source code. Use GitHub-compatible Markdown, HTML and externally hosted SVG/GIF images. Do not give explanations instead of code.
 
-- Add an animated typing headline:
-  "Hi, I'm Kanishka M"
-  "ECE Student | Aspiring VLSI Engineer"
-  "Embedded Systems Developer"
-  "FPGA & RTL Design Enthusiast"
-- Add a beautiful animated GIF or technology-themed banner.
-- Include a short professional introduction.
+1. HERO SECTION – ANIMATED INTRODUCTION
 
-2. About Me
+- Create a premium futuristic animated header banner.
+- Add an animated typing SVG with these lines:
+  - Hi, I'm Kanishka M
+  - Electronics and Communication Engineering Student
+  - Aspiring VLSI Engineer
+  - Embedded Systems Developer
+  - FPGA & RTL Design Enthusiast
+- Add a professional welcome message.
+- Use an elegant engineering-themed visual with circuit-board patterns, glowing effects and microchip graphics.
+- Keep the design professional and recruiter-friendly.
 
-- Electronics and Communication Engineering student.
-- Interested in VLSI Design, RTL Design, FPGA and Embedded Systems.
-- Passionate about IoT and innovative hardware projects.
-- Always learning and exploring new technologies.
+2. ABOUT ME
 
-3. My Technical Skills
+Create an attractive About Me section with animated icons.
 
-Display skills using attractive animated icons, badges and categorized sections.
+I'm Kanishka M, an Electronics and Communication Engineering student passionate about hardware design and emerging technologies.
 
-Hardware & Design:
+My interests:
+
+- VLSI Design and RTL Design
+- FPGA Development
+- Embedded Systems
+- Internet of Things (IoT)
+- Digital Electronics
+- Hardware and Software Integration
+
+My goal is to develop innovative engineering solutions and build a career in the semiconductor and embedded technology industry.
+
+3. TECHNICAL SKILLS
+
+Create three visually distinct skill categories using technology icons and glowing-style badges.
+
+HARDWARE & DESIGN:
 
 - Verilog HDL
 - RTL Design
 - FPGA
 - Digital Electronics
-- Vivado
+- Xilinx Vivado
 
-Programming:
+PROGRAMMING:
 
 - Embedded C
 - C
 - Python
 
-Tools:
+TOOLS & SOFTWARE:
 
-- Xilinx Vivado
 - Icarus Verilog
 - GTKWave
+- Xilinx Vivado
 - VS Code
 - Google Colab
 
-4. Featured Projects
+Use genuine technology icons from skillicons.dev or Devicon wherever available.
 
-Create attractive project cards with project title, technology tags and GitHub repository links.
+4. FEATURED ENGINEERING PROJECTS
 
-- Traffic Light Controller using Verilog HDL
-- Rainwater Prediction System using Embedded C
-- ESP32-Based Smart Ring Emergency Detection
-- MQTT-Based Remote Relay Control System
+Design an attractive project showcase with individual project cards.
 
-5. My Internship Experience
+PROJECT 01:
+Traffic Light Controller Using Verilog HDL
 
-Show internship details in an elegant timeline with organization name, technologies and project details.
+- FSM-based traffic light control.
+- RTL design and simulation.
+- Icarus Verilog and GTKWave.
+- Display waveform and simulation results.
 
-6. GitHub Analytics
+PROJECT 02:
+Rainwater Prediction System
 
-Include:
+- Developed during Ematrix internship.
+- Embedded C implementation.
+- Rainwater prediction system development.
 
-- GitHub contribution graph
-- GitHub statistics
-- Most used languages
-- Contribution streak
-- Profile visitor counter
+PROJECT 03:
+ESP32-Based Smart Ring Emergency Detection
 
-7. Connect With Me
+- ESP32-based emergency detection concept.
+- Two-stage emergency confirmation.
+- IoT communication and cloud integration.
 
-Create attractive clickable social media buttons:
+PROJECT 04:
+MQTT-Based Remote Relay Control System
 
-- View My LinkedIn
-- Explore My Portfolio
-- Connect on GitHub
-- Contact Me
+- MQTT communication.
+- ESP32 relay control.
+- IoT dashboard and remote monitoring.
 
-Use icons, animated hover effects, glowing borders and smooth visual transitions where supported.
+For every project, provide:
 
-8. Design Theme
+- Project title.
+- Short description.
+- Technology badges.
+- View Project button linking to the relevant GitHub repository.
 
-- Premium black background with purple, blue and cyan accents.
-- Animated typing effect.
-- Floating technology icons.
-- Animated skill badges.
-- Futuristic circuit-board elements.
-- Professional engineering aesthetic.
-- Fully responsive-looking Markdown layout.
+Use placeholder links where repository URLs are not available. Never invent repository URLs.
 
-IMPORTANT:
-Generate the complete GitHub README.md source code.
-Use valid GitHub-supported Markdown and HTML.
-All external images and animations must use working URLs.
-Make the profile unique, recruiter-friendly and professional.
+5. INTERNSHIP EXPERIENCE
+
+Create an elegant vertical timeline.
+
+EMATRIX INTERNSHIP
+
+- Project: Rainwater Prediction System.
+- Technology: Embedded C.
+- Highlight practical project development and technical learning.
+
+Add another internship entry only if verified information is available. Otherwise, leave an editable placeholder.
+
+6. GITHUB ANALYTICS DASHBOARD
+
+Create a premium dashboard with:
+
+- GitHub contribution statistics.
+- GitHub streak statistics.
+- Most used programming languages.
+- GitHub contribution activity graph.
+- Profile visitor counter.
+
+Use supported services such as:
+
+- github-readme-stats
+- streak-stats
+- github-readme-activity-graph
+- profile-counter services.
+
+Use the correct GitHub username placeholder and make all image URLs configurable.
+
+7. CONNECT WITH ME
+
+Create beautiful clickable social buttons with icons.
+
+- LinkedIn: https://www.linkedin.com/in/kanishka-mani-ece-engineer
+- GitHub: Use my actual GitHub username.
+- Portfolio: Add an editable placeholder until my public website link is available.
+- Email: Add an editable placeholder until my public email is confirmed.
+
+Use attractive badges with labels:
+VIEW LINKEDIN | EXPLORE PORTFOLIO | GITHUB PROFILE | CONTACT ME
+
+8. ANIMATION AND VISUAL DESIGN
+
+Use:
+
+- Animated typing SVG.
+- Futuristic technology banner.
+- Glowing skill badges.
+- Animated contribution graph.
+- Circuit-board-inspired visual elements.
+- Neon blue, purple and cyan accents.
+- Professional section separators.
+- Consistent typography and spacing.
+
+Use GitHub-supported HTML and Markdown. Avoid JavaScript, CSS animations and unsupported interactive components because GitHub README files do not execute them.
+
+9. FINAL DESIGN REQUIREMENTS
+
+- Make the profile visually impressive on desktop and mobile.
+- Use centered headings and clean section alignment.
+- Avoid excessive emojis.
+- Avoid unnecessary text.
+- Make the profile look like a premium VLSI and Embedded Systems engineer's portfolio.
+- Ensure images and badges use valid external URLs.
+- Do not fabricate achievements, internship details, project links or statistics.
+- Add clear comments showing where I should replace usernames, email and portfolio links.
+
+FINAL OUTPUT:
+Generate one complete README.md file in a single Markdown code block, ready to copy into my GitHub profile repository.
